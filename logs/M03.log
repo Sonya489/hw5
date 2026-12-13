@@ -1,0 +1,133 @@
+warning: -i or -I work for safety properties only
+pan:1: assertion violated  !( !( !((incrit[0]&&incrit[1])))) (at depth 190)
+pan: wrote m.pml.trail
+pan: reducing search depth to 191
+pan: wrote m.pml.trail
+pan: reducing search depth to 189
+pan: wrote m.pml.trail
+pan: reducing search depth to 173
+pan: wrote m.pml.trail
+pan: reducing search depth to 171
+pan: wrote m.pml.trail
+pan: reducing search depth to 170
+pan: wrote m.pml.trail
+pan: reducing search depth to 168
+pan: wrote m.pml.trail
+pan: reducing search depth to 153
+pan: wrote m.pml.trail
+pan: reducing search depth to 151
+pan: wrote m.pml.trail
+pan: reducing search depth to 151
+pan: wrote m.pml.trail
+pan: reducing search depth to 149
+pan: wrote m.pml.trail
+pan: reducing search depth to 134
+pan: wrote m.pml.trail
+pan: reducing search depth to 132
+pan: wrote m.pml.trail
+pan: reducing search depth to 132
+pan: wrote m.pml.trail
+pan: reducing search depth to 130
+pan: wrote m.pml.trail
+pan: reducing search depth to 115
+pan: wrote m.pml.trail
+pan: reducing search depth to 113
+pan: wrote m.pml.trail
+pan: reducing search depth to 113
+pan: wrote m.pml.trail
+pan: reducing search depth to 111
+pan: wrote m.pml.trail
+pan: reducing search depth to 96
+pan: wrote m.pml.trail
+pan: reducing search depth to 94
+pan: wrote m.pml.trail
+pan: reducing search depth to 93
+pan: wrote m.pml.trail
+pan: reducing search depth to 92
+pan: wrote m.pml.trail
+pan: reducing search depth to 91
+pan: wrote m.pml.trail
+pan: reducing search depth to 76
+pan: wrote m.pml.trail
+pan: reducing search depth to 74
+pan: wrote m.pml.trail
+pan: reducing search depth to 73
+pan: wrote m.pml.trail
+pan: reducing search depth to 72
+pan: wrote m.pml.trail
+pan: reducing search depth to 71
+pan: wrote m.pml.trail
+pan: reducing search depth to 71
+pan: wrote m.pml.trail
+pan: reducing search depth to 70
+pan: wrote m.pml.trail
+pan: reducing search depth to 69
+pan: wrote m.pml.trail
+pan: reducing search depth to 56
+pan: wrote m.pml.trail
+pan: reducing search depth to 54
+pan: wrote m.pml.trail
+pan: reducing search depth to 54
+pan: wrote m.pml.trail
+pan: reducing search depth to 52
+pan: wrote m.pml.trail
+pan: reducing search depth to 51
+pan: wrote m.pml.trail
+pan: reducing search depth to 50
+pan: wrote m.pml.trail
+pan: reducing search depth to 49
+pan: wrote m.pml.trail
+pan: reducing search depth to 49
+pan: wrote m.pml.trail
+pan: reducing search depth to 48
+pan: wrote m.pml.trail
+pan: reducing search depth to 47
+pan: wrote m.pml.trail
+pan: reducing search depth to 34
+pan: wrote m.pml.trail
+pan: reducing search depth to 32
+pan: wrote m.pml.trail
+pan: reducing search depth to 32
+pan: wrote m.pml.trail
+pan: reducing search depth to 30
+pan: wrote m.pml.trail
+pan: reducing search depth to 29
+pan: wrote m.pml.trail
+pan: reducing search depth to 28
+pan: wrote m.pml.trail
+pan: reducing search depth to 27
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Full statespace search for:
+	never claim         	+ (s1_mutex)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 48 byte, depth reached 190, errors: 48
+      301 states, stored
+     1602 states, matched
+     1903 transitions (= stored+matched)
+      746 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.022	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.821	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    0.002	memory used for DFS stack (-m27)
+  128.730	total actual memory usage
+
+
+unreached in proctype P
+	m.pml:66, state 28, "-end-"
+	(1 of 28 states)
+unreached in init
+	(0 of 4 states)
+unreached in claim s1_mutex
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds

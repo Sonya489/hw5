@@ -1,0 +1,372 @@
+warning: -i or -I work for safety properties only
+pan:1: assertion violated  !( !(((ot[0]<=1)&&(ot[1]<=1)))) (at depth 305)
+pan: wrote m.pml.trail
+pan: reducing search depth to 306
+pan: wrote m.pml.trail
+pan: reducing search depth to 302
+pan: wrote m.pml.trail
+pan: reducing search depth to 298
+pan: wrote m.pml.trail
+pan: reducing search depth to 294
+pan: wrote m.pml.trail
+pan: reducing search depth to 292
+pan: wrote m.pml.trail
+pan: reducing search depth to 292
+pan: wrote m.pml.trail
+pan: reducing search depth to 290
+pan: wrote m.pml.trail
+pan: reducing search depth to 290
+pan: wrote m.pml.trail
+pan: reducing search depth to 288
+pan: wrote m.pml.trail
+pan: reducing search depth to 288
+pan: wrote m.pml.trail
+pan: reducing search depth to 286
+pan: wrote m.pml.trail
+pan: reducing search depth to 278
+pan: wrote m.pml.trail
+pan: reducing search depth to 274
+pan: wrote m.pml.trail
+pan: reducing search depth to 270
+pan: wrote m.pml.trail
+pan: reducing search depth to 268
+pan: wrote m.pml.trail
+pan: reducing search depth to 268
+pan: wrote m.pml.trail
+pan: reducing search depth to 266
+pan: wrote m.pml.trail
+pan: reducing search depth to 266
+pan: wrote m.pml.trail
+pan: reducing search depth to 262
+pan: wrote m.pml.trail
+pan: reducing search depth to 260
+pan: wrote m.pml.trail
+pan: reducing search depth to 260
+pan: wrote m.pml.trail
+pan: reducing search depth to 258
+pan: wrote m.pml.trail
+pan: reducing search depth to 258
+pan: wrote m.pml.trail
+pan: reducing search depth to 254
+pan: wrote m.pml.trail
+pan: reducing search depth to 252
+pan: wrote m.pml.trail
+pan: reducing search depth to 252
+pan: wrote m.pml.trail
+pan: reducing search depth to 250
+pan: wrote m.pml.trail
+pan: reducing search depth to 250
+pan: wrote m.pml.trail
+pan: reducing search depth to 246
+pan: wrote m.pml.trail
+pan: reducing search depth to 244
+pan: wrote m.pml.trail
+pan: reducing search depth to 244
+pan: wrote m.pml.trail
+pan: reducing search depth to 242
+pan: wrote m.pml.trail
+pan: reducing search depth to 242
+pan: wrote m.pml.trail
+pan: reducing search depth to 238
+pan: wrote m.pml.trail
+pan: reducing search depth to 236
+pan: wrote m.pml.trail
+pan: reducing search depth to 236
+pan: wrote m.pml.trail
+pan: reducing search depth to 234
+pan: wrote m.pml.trail
+pan: reducing search depth to 229
+pan: wrote m.pml.trail
+pan: reducing search depth to 225
+pan: wrote m.pml.trail
+pan: reducing search depth to 221
+pan: wrote m.pml.trail
+pan: reducing search depth to 219
+pan: wrote m.pml.trail
+pan: reducing search depth to 219
+pan: wrote m.pml.trail
+pan: reducing search depth to 217
+pan: wrote m.pml.trail
+pan: reducing search depth to 217
+pan: wrote m.pml.trail
+pan: reducing search depth to 215
+pan: wrote m.pml.trail
+pan: reducing search depth to 215
+pan: wrote m.pml.trail
+pan: reducing search depth to 215
+pan: wrote m.pml.trail
+pan: reducing search depth to 213
+pan: wrote m.pml.trail
+pan: reducing search depth to 213
+pan: wrote m.pml.trail
+pan: reducing search depth to 211
+pan: wrote m.pml.trail
+pan: reducing search depth to 211
+pan: wrote m.pml.trail
+pan: reducing search depth to 211
+pan: wrote m.pml.trail
+pan: reducing search depth to 209
+pan: wrote m.pml.trail
+pan: reducing search depth to 209
+pan: wrote m.pml.trail
+pan: reducing search depth to 207
+pan: wrote m.pml.trail
+pan: reducing search depth to 207
+pan: wrote m.pml.trail
+pan: reducing search depth to 207
+pan: wrote m.pml.trail
+pan: reducing search depth to 205
+pan: wrote m.pml.trail
+pan: reducing search depth to 205
+pan: wrote m.pml.trail
+pan: reducing search depth to 203
+pan: wrote m.pml.trail
+pan: reducing search depth to 203
+pan: wrote m.pml.trail
+pan: reducing search depth to 202
+pan: wrote m.pml.trail
+pan: reducing search depth to 198
+pan: wrote m.pml.trail
+pan: reducing search depth to 194
+pan: wrote m.pml.trail
+pan: reducing search depth to 192
+pan: wrote m.pml.trail
+pan: reducing search depth to 192
+pan: wrote m.pml.trail
+pan: reducing search depth to 190
+pan: wrote m.pml.trail
+pan: reducing search depth to 190
+pan: wrote m.pml.trail
+pan: reducing search depth to 188
+pan: wrote m.pml.trail
+pan: reducing search depth to 188
+pan: wrote m.pml.trail
+pan: reducing search depth to 186
+pan: wrote m.pml.trail
+pan: reducing search depth to 186
+pan: wrote m.pml.trail
+pan: reducing search depth to 184
+pan: wrote m.pml.trail
+pan: reducing search depth to 172
+pan: wrote m.pml.trail
+pan: reducing search depth to 168
+pan: wrote m.pml.trail
+pan: reducing search depth to 166
+pan: wrote m.pml.trail
+pan: reducing search depth to 166
+pan: wrote m.pml.trail
+pan: reducing search depth to 164
+pan: wrote m.pml.trail
+pan: reducing search depth to 164
+pan: wrote m.pml.trail
+pan: reducing search depth to 162
+pan: wrote m.pml.trail
+pan: reducing search depth to 162
+pan: wrote m.pml.trail
+pan: reducing search depth to 160
+pan: wrote m.pml.trail
+pan: reducing search depth to 160
+pan: wrote m.pml.trail
+pan: reducing search depth to 158
+pan: wrote m.pml.trail
+pan: reducing search depth to 158
+pan: wrote m.pml.trail
+pan: reducing search depth to 156
+pan: wrote m.pml.trail
+pan: reducing search depth to 156
+pan: wrote m.pml.trail
+pan: reducing search depth to 154
+pan: wrote m.pml.trail
+pan: reducing search depth to 154
+pan: wrote m.pml.trail
+pan: reducing search depth to 152
+pan: wrote m.pml.trail
+pan: reducing search depth to 152
+pan: wrote m.pml.trail
+pan: reducing search depth to 150
+pan: wrote m.pml.trail
+pan: reducing search depth to 150
+pan: wrote m.pml.trail
+pan: reducing search depth to 148
+pan: wrote m.pml.trail
+pan: reducing search depth to 148
+pan: wrote m.pml.trail
+pan: reducing search depth to 146
+pan: wrote m.pml.trail
+pan: reducing search depth to 146
+pan: wrote m.pml.trail
+pan: reducing search depth to 144
+pan: wrote m.pml.trail
+pan: reducing search depth to 144
+pan: wrote m.pml.trail
+pan: reducing search depth to 142
+pan: wrote m.pml.trail
+pan: reducing search depth to 142
+pan: wrote m.pml.trail
+pan: reducing search depth to 140
+pan: wrote m.pml.trail
+pan: reducing search depth to 140
+pan: wrote m.pml.trail
+pan: reducing search depth to 138
+pan: wrote m.pml.trail
+pan: reducing search depth to 138
+pan: wrote m.pml.trail
+pan: reducing search depth to 136
+pan: wrote m.pml.trail
+pan: reducing search depth to 136
+pan: wrote m.pml.trail
+pan: reducing search depth to 134
+pan: wrote m.pml.trail
+pan: reducing search depth to 134
+pan: wrote m.pml.trail
+pan: reducing search depth to 132
+pan: wrote m.pml.trail
+pan: reducing search depth to 127
+pan: wrote m.pml.trail
+pan: reducing search depth to 123
+pan: wrote m.pml.trail
+pan: reducing search depth to 119
+pan: wrote m.pml.trail
+pan: reducing search depth to 117
+pan: wrote m.pml.trail
+pan: reducing search depth to 117
+pan: wrote m.pml.trail
+pan: reducing search depth to 115
+pan: wrote m.pml.trail
+pan: reducing search depth to 115
+pan: wrote m.pml.trail
+pan: reducing search depth to 113
+pan: wrote m.pml.trail
+pan: reducing search depth to 113
+pan: wrote m.pml.trail
+pan: reducing search depth to 113
+pan: wrote m.pml.trail
+pan: reducing search depth to 111
+pan: wrote m.pml.trail
+pan: reducing search depth to 111
+pan: wrote m.pml.trail
+pan: reducing search depth to 109
+pan: wrote m.pml.trail
+pan: reducing search depth to 109
+pan: wrote m.pml.trail
+pan: reducing search depth to 109
+pan: wrote m.pml.trail
+pan: reducing search depth to 107
+pan: wrote m.pml.trail
+pan: reducing search depth to 107
+pan: wrote m.pml.trail
+pan: reducing search depth to 105
+pan: wrote m.pml.trail
+pan: reducing search depth to 105
+pan: wrote m.pml.trail
+pan: reducing search depth to 105
+pan: wrote m.pml.trail
+pan: reducing search depth to 103
+pan: wrote m.pml.trail
+pan: reducing search depth to 103
+pan: wrote m.pml.trail
+pan: reducing search depth to 101
+pan: wrote m.pml.trail
+pan: reducing search depth to 101
+pan: wrote m.pml.trail
+pan: reducing search depth to 100
+pan: wrote m.pml.trail
+pan: reducing search depth to 96
+pan: wrote m.pml.trail
+pan: reducing search depth to 92
+pan: wrote m.pml.trail
+pan: reducing search depth to 90
+pan: wrote m.pml.trail
+pan: reducing search depth to 90
+pan: wrote m.pml.trail
+pan: reducing search depth to 88
+pan: wrote m.pml.trail
+pan: reducing search depth to 88
+pan: wrote m.pml.trail
+pan: reducing search depth to 86
+pan: wrote m.pml.trail
+pan: reducing search depth to 86
+pan: wrote m.pml.trail
+pan: reducing search depth to 84
+pan: wrote m.pml.trail
+pan: reducing search depth to 84
+pan: wrote m.pml.trail
+pan: reducing search depth to 82
+pan: wrote m.pml.trail
+pan: reducing search depth to 82
+pan: wrote m.pml.trail
+pan: reducing search depth to 80
+pan: wrote m.pml.trail
+pan: reducing search depth to 70
+pan: wrote m.pml.trail
+pan: reducing search depth to 66
+pan: wrote m.pml.trail
+pan: reducing search depth to 64
+pan: wrote m.pml.trail
+pan: reducing search depth to 64
+pan: wrote m.pml.trail
+pan: reducing search depth to 62
+pan: wrote m.pml.trail
+pan: reducing search depth to 62
+pan: wrote m.pml.trail
+pan: reducing search depth to 60
+pan: wrote m.pml.trail
+pan: reducing search depth to 60
+pan: wrote m.pml.trail
+pan: reducing search depth to 60
+pan: wrote m.pml.trail
+pan: reducing search depth to 58
+pan: wrote m.pml.trail
+pan: reducing search depth to 48
+pan: wrote m.pml.trail
+pan: reducing search depth to 44
+pan: wrote m.pml.trail
+pan: reducing search depth to 42
+pan: wrote m.pml.trail
+pan: reducing search depth to 42
+pan: wrote m.pml.trail
+pan: reducing search depth to 40
+pan: wrote m.pml.trail
+pan: reducing search depth to 40
+pan: wrote m.pml.trail
+pan: reducing search depth to 40
+pan: wrote m.pml.trail
+pan: reducing search depth to 38
+pan: wrote m.pml.trail
+pan: reducing search depth to 38
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Full statespace search for:
+	never claim         	+ (s3_overtake)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 48 byte, depth reached 330, errors: 167
+      555 states, stored
+    14565 states, matched
+    15120 transitions (= stored+matched)
+     3240 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.040	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.820	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    0.002	memory used for DFS stack (-m38)
+  128.730	total actual memory usage
+
+
+unreached in proctype P
+	m.pml:66, state 34, "-end-"
+	(1 of 34 states)
+unreached in init
+	(0 of 4 states)
+unreached in claim s3_overtake
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0.02 seconds
+pan: rate     27750 states/second

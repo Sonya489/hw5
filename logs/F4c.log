@@ -1,0 +1,51 @@
+error: max search depth too small
+Depth= 1999999 States=    1e+06 Transitions= 2.28e+06 Memory=   186.410	t=     0.95 R=   1e+06
+Depth= 1999999 States=    2e+06 Transitions= 4.72e+06 Memory=   186.410	t=     1.84 R=   1e+06
+Depth= 1999999 States=    3e+06 Transitions= 7.57e+06 Memory=   186.410	t=     3.11 R=   1e+06
+Depth= 1999999 States=    4e+06 Transitions= 9.79e+06 Memory=   186.410	t=     3.98 R=   1e+06
+Depth= 1999999 States=    5e+06 Transitions=  1.2e+07 Memory=   186.410	t=     4.84 R=   1e+06
+Depth= 1999999 States=    6e+06 Transitions= 1.43e+07 Memory=   186.410	t=     5.74 R=   1e+06
+Depth= 1999999 States=    7e+06 Transitions= 1.67e+07 Memory=   186.410	t=     6.62 R=   1e+06
+Depth= 1999999 States=    8e+06 Transitions= 1.91e+07 Memory=   186.410	t=     7.46 R=   1e+06
+Depth= 1999999 States=    9e+06 Transitions= 2.13e+07 Memory=   186.410	t=     8.31 R=   1e+06
+Depth= 1999999 States=    1e+07 Transitions= 2.38e+07 Memory=   186.410	t=     9.11 R=   1e+06
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Bit statespace search for:
+	never claim         	+ (mutex)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 72 byte, depth reached 1999999, errors: 0
+ 10309164 states, stored
+ 14251735 states, matched
+ 24560899 transitions (= stored+matched)
+ 33905795 atomic steps
+
+hash factor: 13.0193 (best if > 100.)
+
+bits set per state: 3 (-k3)
+
+Stats on memory usage (in Megabytes):
+  983.158	equivalent memory usage for states (stored*(State-vector + overhead))
+   16.000	memory used for hash array (-w27)
+   15.259	memory used for bit stack
+  106.812	memory used for DFS stack (-m2000000)
+   48.233	other (proc and chan stacks)
+  186.410	total actual memory usage
+
+
+unreached in proctype P
+	m.pml:53, state 52, "-end-"
+	(1 of 52 states)
+unreached in init
+	(0 of 11 states)
+unreached in claim mutex
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 9.37 seconds
+pan: rate 1100230.9 states/second

@@ -1,0 +1,121 @@
+ltl l3_progress: [] ((! ((waiting[0]) || (waiting[1]))) || (<> ((incrit[0]) || (incrit[1]))))
+starting claim 2
+Never claim moves to line 4	[(1)]
+Starting P with pid 2
+  2:	proc  0 (:init::1) m.pml:68 (state 1)	[(run P(0))]
+Starting P with pid 3
+  3:	proc  0 (:init::1) m.pml:68 (state 2)	[(run P(1))]
+  5:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+  7:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 0
+		flag[1] = 1
+  7:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 0
+		flag[1] = 1
+		req[0] = 0
+		req[1] = 1
+  9:	proc  2 (P:1) m.pml:31 (state 5)	[turn = j]
+ 11:	proc  2 (P:1) m.pml:34 (state 6)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+Never claim moves to line 3	[((!(!((waiting[0]||waiting[1])))&&!((incrit[0]||incrit[1]))))]
+ 13:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+Never claim moves to line 8	[(!((incrit[0]||incrit[1])))]
+ 15:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 0
+ 17:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+ 17:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+ 19:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 21:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 23:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 25:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 27:	proc  1 (P:1) m.pml:31 (state 5)	[turn = j]
+		turn = 1
+ 29:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 31:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 33:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 35:	proc  1 (P:1) m.pml:34 (state 6)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 1
+ 37:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 39:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+  <<<<<START OF CYCLE>>>>>
+ 41:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 43:	proc  1 (P:1) m.pml:42 (state 9)	[else]
+ 45:	proc  1 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(1):tick = 1
+ 47:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 49:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 51:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 53:	proc  1 (P:1) m.pml:42 (state 9)	[else]
+ 55:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 57:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 59:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 61:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 63:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 65:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 67:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 69:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 71:	proc  1 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(1):tick = 0
+ 73:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 75:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 77:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 79:	proc  1 (P:1) m.pml:42 (state 9)	[else]
+ 81:	proc  1 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(1):tick = 1
+ 83:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 85:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 0
+ 87:	proc  1 (P:1) m.pml:42 (state 9)	[else]
+ 89:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 91:	proc  2 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(2):tick = 1
+ 93:	proc  2 (P:1) m.pml:42 (state 9)	[else]
+ 95:	proc  1 (P:1) m.pml:42 (state 10)	[tick = (1-tick)]
+		P(1):tick = 0
+spin: trail ends after 95 steps
+#processes: 3
+		flag[0] = 1
+		flag[1] = 1
+		turn = 1
+		req[0] = 1
+		req[1] = 1
+		waiting[0] = 1
+		waiting[1] = 1
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+		ot[0] = 0
+		ot[1] = 0
+ 95:	proc  2 (P:1) m.pml:42 (state 10)
+		P(2):tick = 1
+		P(2):j = 0
+		P(2):i = 1
+ 95:	proc  1 (P:1) m.pml:42 (state 11)
+		P(1):tick = 0
+		P(1):j = 1
+		P(1):i = 0
+ 95:	proc  0 (:init::1) m.pml:68 (state 4) <valid end state>
+ 95:	proc  - (l3_progress:1) _spin_nvr.tmp:7 (state 10)
+3 processes created

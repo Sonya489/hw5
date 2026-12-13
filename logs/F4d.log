@@ -1,0 +1,51 @@
+error: max search depth too small
+Depth= 1999999 States=    1e+06 Transitions= 2.28e+06 Memory=   288.913	t=     0.89 R=   1e+06
+Depth= 1999999 States=    2e+06 Transitions= 4.72e+06 Memory=   334.714	t=     1.78 R=   1e+06
+Depth= 1999999 States=    3e+06 Transitions= 7.57e+06 Memory=   380.515	t=      3.1 R=   1e+06
+Depth= 1999999 States=    4e+06 Transitions= 9.79e+06 Memory=   426.316	t=     4.08 R=   1e+06
+Depth= 1999999 States=    5e+06 Transitions=  1.2e+07 Memory=   472.116	t=     5.08 R=   1e+06
+Depth= 1999999 States=    6e+06 Transitions= 1.43e+07 Memory=   517.917	t=     6.12 R=   1e+06
+Depth= 1999999 States=    7e+06 Transitions= 1.67e+07 Memory=   566.062	t=     7.22 R=   1e+06
+Depth= 1999999 States=    8e+06 Transitions= 1.91e+07 Memory=   612.937	t=     8.28 R=   1e+06
+Depth= 1999999 States=    9e+06 Transitions= 2.13e+07 Memory=   664.890	t=     9.36 R=   1e+06
+Depth= 1999999 States=    1e+07 Transitions= 2.38e+07 Memory=   712.937	t=     10.4 R=   1e+06
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+	+ Compression
+
+Full statespace search for:
+	never claim         	+ (mutex)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 72 byte, depth reached 1999999, errors: 0
+ 10369079 states, stored
+ 14330645 states, matched
+ 24699724 transitions (= stored+matched)
+ 34041832 atomic steps
+hash conflicts:   2884058 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 1067.982	equivalent memory usage for states (stored*(State-vector + overhead))
+  496.664	actual memory usage for states (compression: 46.50%)
+         	state-vector as stored = 14 byte + 36 byte overhead
+  128.000	memory used for hash table (-w24)
+  106.812	memory used for DFS stack (-m2000000)
+  731.296	total actual memory usage
+
+
+nr of templates: [ 0:globals 1:chans 2:procs ]
+collapse counts: [ 0:3868 2:264 3:2 4:1 ]
+unreached in proctype P
+	m.pml:53, state 52, "-end-"
+	(1 of 52 states)
+unreached in init
+	(0 of 11 states)
+unreached in claim mutex
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 10.9 seconds
+pan: rate 954795.49 states/second

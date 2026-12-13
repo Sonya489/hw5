@@ -1,0 +1,146 @@
+ltl s3_overtake: [] (((ot[0]<=1)) && ((ot[1]<=1)))
+starting claim 2
+Never claim moves to line 4	[(1)]
+Starting P with pid 2
+  2:	proc  0 (:init::1) m.pml:68 (state 1)	[(run P(0))]
+Starting P with pid 3
+  3:	proc  0 (:init::1) m.pml:68 (state 2)	[(run P(1))]
+  5:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 0
+  5:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 0
+		req[0] = 1
+		req[1] = 0
+  7:	proc  1 (P:1) m.pml:28 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+  9:	proc  1 (P:1) m.pml:31 (state 6)	[turn = j]
+		turn = 1
+ 11:	proc  1 (P:1) m.pml:44 (state 7)	[((!(flag[j])||(turn==i)))]
+ 13:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+ 13:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+ 15:	proc  2 (P:1) m.pml:28 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 1
+ 17:	proc  1 (P:1) m.pml:48 (state 14)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 1
+ 17:	proc  1 (P:1) m.pml:49 (state 15)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+ 17:	proc  1 (P:1) m.pml:50 (state 16)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+ 17:	proc  1 (P:1) m.pml:51 (state 17)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+ 18:	proc  1 (P:1) m.pml:53 (state 18)	[((waiting[j]&&(ot[j]<3)))]
+ 18:	proc  1 (P:1) m.pml:53 (state 19)	[ot[j] = (ot[j]+1)]
+		ot[0] = 0
+		ot[1] = 1
+ 18:	proc  1 (P:1) m.pml:56 (state 24)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 1
+ 20:	proc  1 (P:1) m.pml:58 (state 26)	[assert((nin==1))]
+ 22:	proc  1 (P:1) m.pml:60 (state 27)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+ 22:	proc  1 (P:1) m.pml:60 (state 28)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+ 24:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+ 26:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+ 26:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+ 28:	proc  1 (P:1) m.pml:28 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 1
+ 30:	proc  1 (P:1) m.pml:31 (state 6)	[turn = j]
+ 32:	proc  2 (P:1) m.pml:31 (state 6)	[turn = j]
+		turn = 0
+ 34:	proc  1 (P:1) m.pml:44 (state 7)	[((!(flag[j])||(turn==i)))]
+ 36:	proc  1 (P:1) m.pml:48 (state 14)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 1
+ 36:	proc  1 (P:1) m.pml:49 (state 15)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+ 36:	proc  1 (P:1) m.pml:50 (state 16)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+ 36:	proc  1 (P:1) m.pml:51 (state 17)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+ 37:	proc  1 (P:1) m.pml:53 (state 18)	[((waiting[j]&&(ot[j]<3)))]
+ 37:	proc  1 (P:1) m.pml:53 (state 19)	[ot[j] = (ot[j]+1)]
+		ot[0] = 0
+		ot[1] = 2
+ 37:	proc  1 (P:1) m.pml:56 (state 24)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 2
+spin: _spin_nvr.tmp:3, Error: assertion violated
+spin: text of failed assertion: assert(!(!(((ot[0]<=1)&&(ot[1]<=1)))))
+Never claim moves to line 3	[assert(!(!(((ot[0]<=1)&&(ot[1]<=1)))))]
+spin: trail ends after 38 steps
+#processes: 3
+		flag[0] = 1
+		flag[1] = 1
+		turn = 0
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+		ot[0] = 0
+		ot[1] = 2
+ 38:	proc  2 (P:1) m.pml:44 (state 11)
+		P(2):tick = 0
+		P(2):j = 0
+		P(2):i = 1
+ 38:	proc  1 (P:1) m.pml:58 (state 26)
+		P(1):tick = 0
+		P(1):j = 1
+		P(1):i = 0
+ 38:	proc  0 (:init::1) m.pml:68 (state 4) <valid end state>
+ 38:	proc  - (s3_overtake:1) _spin_nvr.tmp:2 (state 6)
+3 processes created

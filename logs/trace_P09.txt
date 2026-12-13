@@ -1,0 +1,54 @@
+ltl l2_nostarv1: [] ((! (req[1])) || (<> (incrit[1])))
+starting claim 2
+Never claim moves to line 4	[(1)]
+Starting P with pid 2
+  2:	proc  0 (:init::1) m.pml:68 (state 1)	[(run P(0))]
+Starting P with pid 3
+  3:	proc  0 (:init::1) m.pml:68 (state 2)	[(run P(1))]
+  5:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+  7:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 0
+		flag[1] = 1
+  7:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 0
+		flag[1] = 1
+		req[0] = 0
+		req[1] = 1
+Never claim moves to line 3	[((!(!(req[1]))&&!(incrit[1])))]
+  9:	proc  2 (P:1) m.pml:31 (state 5)	[turn = j]
+Never claim moves to line 8	[(!(incrit[1]))]
+ 11:	proc  2 (P:1) m.pml:34 (state 6)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+ 13:	proc  2 (P:1) m.pml:44 (state 7)	[((!(flag[j])||(turn==i)))]
+  <<<<<START OF CYCLE>>>>>
+ 15:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+ 17:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 0
+spin: trail ends after 17 steps
+#processes: 3
+		flag[0] = 0
+		flag[1] = 1
+		turn = 0
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+		ot[0] = 0
+		ot[1] = 0
+ 17:	proc  2 (P:1) m.pml:47 (state 25)
+		P(2):tick = 1
+		P(2):j = 0
+		P(2):i = 1
+ 17:	proc  1 (P:1) m.pml:24 (state 31)
+		P(1):tick = 0
+		P(1):j = 1
+		P(1):i = 0
+ 17:	proc  0 (:init::1) m.pml:68 (state 4) <valid end state>
+ 17:	proc  - (l2_nostarv1:1) _spin_nvr.tmp:7 (state 10)
+3 processes created

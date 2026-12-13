@@ -1,0 +1,59 @@
+error: max search depth too small
+Depth= 1999999 States=    1e+06 Transitions= 2.97e+06 Memory=   303.855	t=     0.64 R=   2e+06
+Depth= 1999999 States=    2e+06 Transitions= 6.94e+06 Memory=   364.890	t=     1.41 R=   1e+06
+Depth= 1999999 States=    3e+06 Transitions=  1.1e+07 Memory=   425.925	t=     2.25 R=   1e+06
+Depth= 1999999 States=    4e+06 Transitions= 1.51e+07 Memory=   486.960	t=     3.14 R=   1e+06
+Depth= 1999999 States=    5e+06 Transitions= 2.02e+07 Memory=   547.995	t=     4.52 R=   1e+06
+Depth= 1999999 States=    6e+06 Transitions= 2.44e+07 Memory=   609.030	t=     5.78 R=   1e+06
+Depth= 1999999 States=    7e+06 Transitions= 2.86e+07 Memory=   670.066	t=        7 R=   1e+06
+Depth= 1999999 States=    8e+06 Transitions=  3.3e+07 Memory=   731.101	t=     8.45 R=   9e+05
+Depth= 1999999 States=    9e+06 Transitions= 3.71e+07 Memory=   792.136	t=     9.71 R=   9e+05
+Depth= 1999999 States=    1e+07 Transitions= 4.13e+07 Memory=   853.171	t=     11.1 R=   9e+05
+Depth= 1999999 States=  1.1e+07 Transitions= 4.57e+07 Memory=   914.206	t=     12.6 R=   9e+05
+Depth= 1999999 States=  1.2e+07 Transitions=    5e+07 Memory=   975.241	t=     14.1 R=   9e+05
+Depth= 1999999 States=  1.3e+07 Transitions= 5.41e+07 Memory=  1036.277	t=     15.5 R=   8e+05
+Depth= 1999999 States=  1.4e+07 Transitions= 5.83e+07 Memory=  1097.312	t=       17 R=   8e+05
+Depth= 1999999 States=  1.5e+07 Transitions= 6.25e+07 Memory=  1158.347	t=     18.5 R=   8e+05
+Depth= 1999999 States=  1.6e+07 Transitions= 6.71e+07 Memory=  1219.382	t=     20.3 R=   8e+05
+Depth= 1999999 States=  1.7e+07 Transitions= 7.13e+07 Memory=  1280.417	t=       22 R=   8e+05
+Depth= 1999999 States=  1.8e+07 Transitions= 7.55e+07 Memory=  1341.452	t=     23.8 R=   8e+05
+Depth= 1999999 States=  1.9e+07 Transitions= 7.97e+07 Memory=  1402.487	t=     25.6 R=   7e+05
+Depth= 1999999 States=    2e+07 Transitions= 8.38e+07 Memory=  1463.523	t=     27.6 R=   7e+05
+Depth= 1999999 States=  2.1e+07 Transitions=  8.8e+07 Memory=  1524.558	t=     29.3 R=   7e+05
+Depth= 1999999 States=  2.2e+07 Transitions= 9.24e+07 Memory=  1585.593	t=     31.3 R=   7e+05
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (mutex)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 72 byte, depth reached 1999999, errors: 0
+ 22397052 states, stored
+ 72130789 states, matched
+ 94527841 transitions (= stored+matched)
+1.8723277e+08 atomic steps
+hash conflicts:  28794499 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 2135.949	equivalent memory usage for states (stored*(State-vector + overhead))
+ 1375.098	actual memory usage for states (compression: 64.38%)
+         	state-vector as stored = 36 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+  106.812	memory used for DFS stack (-m2000000)
+ 1609.812	total actual memory usage
+
+
+unreached in proctype P
+	m.pml:53, state 52, "-end-"
+	(1 of 52 states)
+unreached in init
+	(0 of 11 states)
+unreached in claim mutex
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 32.3 seconds
+pan: rate  693836.8 states/second

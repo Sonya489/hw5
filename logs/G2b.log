@@ -1,0 +1,34 @@
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (nostarv0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 48 byte, depth reached 874, errors: 0
+     2537 states, stored (7537 visited)
+    13201 states, matched
+    20738 transitions (= visited+matched)
+    29113 atomic steps
+hash conflicts:        40 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.184	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.383	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+  106.812	memory used for DFS stack (-m2000000)
+  235.105	total actual memory usage
+
+
+unreached in proctype P
+	m.pml:53, state 52, "-end-"
+	(1 of 52 states)
+unreached in init
+	(0 of 11 states)
+unreached in claim nostarv0
+	_spin_nvr.tmp:10, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds

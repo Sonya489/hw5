@@ -1,0 +1,1134 @@
+ltl l1_nostarv0: [] ((! (req[0])) || (<> (incrit[0])))
+starting claim 2
+Never claim moves to line 4	[(1)]
+Starting P with pid 2
+  2:	proc  0 (:init::1) m.pml:68 (state 1)	[(run P(0))]
+Starting P with pid 3
+  3:	proc  0 (:init::1) m.pml:68 (state 2)	[(run P(1))]
+  5:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+  7:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 0
+		flag[1] = 1
+  7:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 0
+		flag[1] = 1
+		req[0] = 0
+		req[1] = 1
+  9:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+ 11:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 13:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+ 15:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 17:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+ 19:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+ 21:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 23:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+ 25:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+ 25:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+ 27:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 29:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+ 31:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 33:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 1
+ 35:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+ 37:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 39:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+ 41:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+ 43:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 45:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+ 47:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 49:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 1
+ 49:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+ 49:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+ 49:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+ 50:	proc  1 (P:1) m.pml:53 (state 17)	[((waiting[j]&&(ot[j]<3)))]
+ 50:	proc  1 (P:1) m.pml:53 (state 18)	[ot[j] = (ot[j]+1)]
+		ot[0] = 0
+		ot[1] = 1
+ 50:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 1
+ 52:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+ 54:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 56:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+ 58:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+ 60:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 62:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+ 64:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 66:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+ 66:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+ 68:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+ 70:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+ 72:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+ 74:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+ 76:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+ 78:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+ 78:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+ 78:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+ 78:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+ 79:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+ 80:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+ 80:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 0
+ 82:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+ 84:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+ 84:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+ 86:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+ 88:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+ 90:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+ 92:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+ 92:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 0
+		req[1] = 1
+ 94:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+ 96:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 0
+ 98:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+ 98:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+100:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+102:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+104:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+106:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+108:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 1
+110:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+112:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+114:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+116:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+118:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+120:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+122:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+124:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 1
+124:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+124:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+124:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 1
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+125:	proc  1 (P:1) m.pml:53 (state 17)	[((waiting[j]&&(ot[j]<3)))]
+125:	proc  1 (P:1) m.pml:53 (state 18)	[ot[j] = (ot[j]+1)]
+		ot[0] = 0
+		ot[1] = 1
+125:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 1
+127:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+129:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+131:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+133:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+135:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+137:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+139:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+141:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+141:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+143:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+145:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+147:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+149:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+151:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+153:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+153:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+153:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+153:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+154:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+155:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+155:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 0
+157:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+159:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+159:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+161:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+163:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+165:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+167:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 0
+169:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+171:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 0
+171:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 0
+		req[0] = 1
+		req[1] = 0
+173:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+175:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+175:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+177:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+179:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+181:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+181:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+181:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+181:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+182:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+183:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+183:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+185:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+187:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+189:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+191:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+193:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+195:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+197:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+199:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+201:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+201:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+203:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+205:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+207:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+209:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+211:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+213:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+215:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+215:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+215:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+215:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+216:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+217:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+217:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+219:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+221:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+221:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+223:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+225:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+227:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 0
+229:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+229:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 0
+231:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+233:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+235:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+235:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+237:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+239:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+241:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+241:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+241:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+241:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+242:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+243:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+243:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+245:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+247:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+249:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+251:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+253:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+255:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+257:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+259:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+261:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+261:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+263:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+265:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 1
+267:	proc  2 (P:1) m.pml:40 (state 8)	[else]
+269:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+271:	proc  2 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(2):tick = 0
+273:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+275:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+275:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+275:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+275:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+276:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+277:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+277:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+279:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+281:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+281:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+283:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+285:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+287:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+287:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 0
+289:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+291:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+293:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+295:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+297:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+299:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+301:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+301:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+303:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+303:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+303:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+303:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+304:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+305:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+305:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+307:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+309:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+309:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+311:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+313:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+315:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+317:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+319:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+319:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+319:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+319:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+320:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+321:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+321:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+323:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+325:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 0
+327:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+327:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 0
+329:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+329:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+331:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+333:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+335:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+337:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+339:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+341:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+343:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+343:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+345:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+345:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+345:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+345:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 1
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+346:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+347:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+347:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+349:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+351:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+351:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+353:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+355:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+357:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+359:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+361:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+361:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 1
+363:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 1
+365:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 1
+		waiting[1] = 0
+365:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 1
+		req[1] = 0
+		waiting[0] = 1
+		waiting[1] = 0
+365:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 1
+		req[1] = 0
+		waiting[0] = 1
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+365:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 1
+		req[1] = 0
+		waiting[0] = 1
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+366:	proc  2 (P:1) m.pml:53 (state 17)	[((waiting[j]&&(ot[j]<3)))]
+366:	proc  2 (P:1) m.pml:53 (state 18)	[ot[j] = (ot[j]+1)]
+		ot[0] = 1
+		ot[1] = 0
+366:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+		ot[0] = 1
+		ot[1] = 0
+368:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+370:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+370:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+372:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+374:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+376:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+378:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+380:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+382:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+382:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+382:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+382:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+383:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+384:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+384:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+		ot[0] = 0
+		ot[1] = 0
+386:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+388:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+390:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+392:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+392:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+394:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+396:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+396:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 0
+		req[1] = 1
+398:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+400:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+402:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+404:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+406:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+406:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+406:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+406:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+407:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+408:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+408:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+410:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+412:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+412:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+414:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+416:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+416:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 0
+418:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+420:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+422:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+424:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+424:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+424:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+424:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+425:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+426:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+426:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+428:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+430:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+432:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+434:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+436:	proc  2 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+436:	proc  2 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 0
+		req[1] = 1
+438:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+438:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+440:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+442:	proc  2 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 0
+		waiting[1] = 1
+444:	proc  2 (P:1) m.pml:40 (state 6)	[((turn==i))]
+446:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 1
+448:	proc  2 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+448:	proc  2 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+448:	proc  2 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+448:	proc  2 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 1
+		nin = 1
+449:	proc  2 (P:1) m.pml:54 (state 19)	[else]
+450:	proc  2 (P:1) m.pml:54 (state 20)	[(1)]
+450:	proc  2 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+452:	proc  2 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+454:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+454:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 1
+		req[0] = 1
+		req[1] = 0
+456:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+458:	proc  2 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+458:	proc  2 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+460:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+462:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 0
+464:	proc  2 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 0
+466:	proc  1 (P:1) m.pml:40 (state 6)	[((turn==i))]
+468:	proc  1 (P:1) m.pml:48 (state 13)	[waiting[i] = 0]
+		waiting[0] = 0
+		waiting[1] = 0
+468:	proc  1 (P:1) m.pml:49 (state 14)	[req[i] = 0]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+468:	proc  1 (P:1) m.pml:50 (state 15)	[incrit[i] = 1]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+468:	proc  1 (P:1) m.pml:51 (state 16)	[nin = (nin+1)]
+		req[0] = 0
+		req[1] = 0
+		waiting[0] = 0
+		waiting[1] = 0
+		incrit[0] = 1
+		incrit[1] = 0
+		nin = 1
+469:	proc  1 (P:1) m.pml:54 (state 19)	[else]
+470:	proc  1 (P:1) m.pml:54 (state 20)	[(1)]
+470:	proc  1 (P:1) m.pml:56 (state 23)	[ot[i] = 0]
+472:	proc  1 (P:1) m.pml:58 (state 25)	[assert((nin==1))]
+474:	proc  1 (P:1) m.pml:60 (state 26)	[incrit[i] = 0]
+		incrit[0] = 0
+		incrit[1] = 0
+474:	proc  1 (P:1) m.pml:60 (state 27)	[nin = (nin-1)]
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+476:	proc  1 (P:1) m.pml:62 (state 29)	[turn = j]
+		turn = 1
+478:	proc  2 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 1
+		flag[1] = 0
+480:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+482:	proc  1 (P:1) m.pml:64 (state 30)	[flag[i] = 0]
+		flag[0] = 0
+		flag[1] = 0
+484:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+486:	proc  1 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(1):tick = 1
+488:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+490:	proc  1 (P:1) m.pml:26 (state 2)	[flag[i] = 1]
+		flag[0] = 1
+		flag[1] = 0
+490:	proc  1 (P:1) m.pml:26 (state 3)	[req[i] = 1]
+		flag[0] = 1
+		flag[1] = 0
+		req[0] = 1
+		req[1] = 0
+Never claim moves to line 3	[((!(!(req[0]))&&!(incrit[0])))]
+492:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+Never claim moves to line 8	[(!(incrit[0]))]
+494:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+496:	proc  1 (P:1) m.pml:34 (state 5)	[waiting[i] = 1]
+		waiting[0] = 1
+		waiting[1] = 0
+498:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+500:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+502:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 0
+504:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+506:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+508:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+510:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+512:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 1
+514:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+516:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+518:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+520:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+  <<<<<START OF CYCLE>>>>>
+522:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 0
+524:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+526:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+528:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+530:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+532:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 1
+534:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+536:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+538:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 0
+540:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+542:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+544:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+546:	proc  1 (P:1) m.pml:40 (state 9)	[tick = (1-tick)]
+		P(1):tick = 1
+548:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 0
+550:	proc  1 (P:1) m.pml:40 (state 8)	[else]
+552:	proc  2 (P:1) m.pml:25 (state 1)	[tick = (1-tick)]
+		P(2):tick = 1
+spin: trail ends after 552 steps
+#processes: 3
+		flag[0] = 1
+		flag[1] = 0
+		turn = 1
+		req[0] = 1
+		req[1] = 0
+		waiting[0] = 1
+		waiting[1] = 0
+		incrit[0] = 0
+		incrit[1] = 0
+		nin = 0
+		ot[0] = 0
+		ot[1] = 0
+552:	proc  2 (P:1) m.pml:24 (state 31)
+		P(2):tick = 1
+		P(2):j = 0
+		P(2):i = 1
+552:	proc  1 (P:1) m.pml:40 (state 9)
+		P(1):tick = 1
+		P(1):j = 1
+		P(1):i = 0
+552:	proc  0 (:init::1) m.pml:68 (state 4) <valid end state>
+552:	proc  - (l1_nostarv0:1) _spin_nvr.tmp:7 (state 10)
+3 processes created
