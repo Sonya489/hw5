@@ -6,8 +6,6 @@ WHAT="${1:-all}"
 mkdir -p logs build
 TIMEOUT="${TIMEOUT:-300}"
 
-# check ID MODEL SPIN_DEFS GCC_DEFS PROP|NOLTL PAN_FLAGS EXPECT(pass|fail) SUMMARY DESC
-# NOLTL = без LTL: проверяются assert и deadlock
 check() {
   local id="$1" model="$2" sdefs="$3" gdefs="$4" prop="$5" pflags="$6" expect="$7" sumf="$8" desc="$9"
   local dir="build/$id"
@@ -30,7 +28,7 @@ check() {
   [ -z "$mem" ] && mem=$(grep -E 'memory used for hash array' "logs/$id.log" | head -1 | awk '{print $1}')
   smem=$(grep -E 'actual memory usage for states' "logs/$id.log" | head -1 | awk '{print $1}')
   if [ -z "${errs:-}" ]; then res="timeout"
-  elif grep -q 'max search depth too small' "logs/$id.log"; then res="incomplete"   # обход оборван по глубине - вердикта нет
+  elif grep -q 'max search depth too small' "logs/$id.log"; then res="incomplete"
   elif [ "$errs" = "0" ]; then res="pass"; else res="fail"; fi
   if [ "$res" != "$expect" ]; then mark=" !!"; fi
 
@@ -52,7 +50,6 @@ header() {
 if [ "$WHAT" = "all" ] || [ "$WHAT" = "peterson" ]; then
   S=logs/summary_peterson.md; header "$S"
   M=peterson.pml
-  # --- корректный алгоритм ---
   check P01 $M "" "" s1_mutex    "-a"    pass $S "Peterson"
   check P02 $M "" "" s2_flag     "-a"    pass $S "Peterson"
   check P03 $M "" "" s3_overtake "-a"    pass $S "Peterson"
@@ -60,14 +57,11 @@ if [ "$WHAT" = "all" ] || [ "$WHAT" = "peterson" ]; then
   check P05 $M "" "" l2_nostarv1 "-a -f" pass $S "Peterson"
   check P06 $M "" "" l3_progress "-a -f" pass $S "Peterson"
   check P07 $M "" "" NOLTL       ""      pass $S "Peterson (assert + deadlock)"
-  # --- без fairness ---
   check P08 $M "" "" l1_nostarv0 "-a"    fail $S "Peterson, без fairness"
   check P09 $M "" "" l2_nostarv1 "-a"    fail $S "Peterson, без fairness"
   check P10 $M "" "" l3_progress "-a"    fail $S "Peterson, без fairness"
-  # --- блокирующий guard ---
   check P11 $M "-DBLOCKING_WAIT" "" l1_nostarv0 "-a -f" pass $S "Peterson, BLOCKING_WAIT"
   check P12 $M "-DBLOCKING_WAIT" "" l3_progress "-a -f" pass $S "Peterson, BLOCKING_WAIT"
-  # --- Мутанты ---
   check M01 $M "-DWAIT_EARLY" "-DREACH" s3_overtake "-a -i" fail $S "WAIT_EARLY"
   check M02 $M "-DWAIT_EARLY" "" s1_mutex    "-a"    pass $S "WAIT_EARLY"
   check M03 $M "-DBUG_NOCHECK" "-DREACH" s1_mutex "-a -i" fail $S "BUG_NOCHECK"
@@ -77,12 +71,10 @@ if [ "$WHAT" = "all" ] || [ "$WHAT" = "peterson" ]; then
   check M07 $M "-DBUG_NOTURN" "" s1_mutex    "-a"    pass $S "BUG_NOTURN"
   check M08 $M "-DBUG_ALT" "" s1_mutex       "-a"    pass $S "BUG_ALT"
   check M09 $M "-DBUG_ALT" "" l1_nostarv0    "-a -f" fail $S "BUG_ALT"
-  # --- без -i (для сравнения длины трасс) ---
   check M10 $M "-DWAIT_EARLY" "" s3_overtake "-a"    fail $S "WAIT_EARLY, без -i"
   check M11 $M "-DBUG_NOCHECK" "" s1_mutex   "-a"    fail $S "BUG_NOCHECK, без -i"
   check M12 $M "-DBUG_NOCHECK" "" NOLTL      ""      fail $S "BUG_NOCHECK (assert), без -i"
   check M13 $M "-DBUG_NOTURN -DBLOCKING_WAIT" "" NOLTL "" fail $S "BUG_NOTURN+BLOCKING, без -i"
-  # --- ошибочная формула ---
   check P13 $M "" "" x1_flagbug "-a -f" fail $S "Peterson, формула с flag (ошибка спецификации)"
   echo; cat "$S"
 fi
@@ -92,7 +84,7 @@ if [ "$WHAT" = "all" ] || [ "$WHAT" = "filter" ]; then
   M=filter.pml
   for n in 2 3 4; do
     D="-DNPROC=$n"
-    exp=pass; [ "$n" = "4" ] && exp=incomplete   # N=4 не помещается в лимит глубины
+    exp=pass; [ "$n" = "4" ] && exp=incomplete
     check F${n}a $M "$D" "" mutex "-a -m2000000" $exp $S "N=$n POR (по умолч.)"
     check F${n}b $M "$D" "-DNOREDUCE" mutex "-a -m2000000" $exp $S "N=$n без POR"
     check F${n}c $M "$D" "-DBITSTATE" mutex "-a -m2000000" $exp $S "N=$n bitstate"

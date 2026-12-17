@@ -15,7 +15,7 @@ proctype P(byte i)
     bit tick = 0;
 
     do
-    :: tick = 1 - tick               /* простой */
+    :: tick = 1 - tick
     :: l = 1;
        do
        :: l < NPROC ->
@@ -25,7 +25,7 @@ proctype P(byte i)
           do
           :: pass -> break
           :: else ->
-             atomic {                /* один опрос условия ожидания */
+             atomic {
                  ok = true; k = 0;
                  do
                  :: k < NPROC ->
